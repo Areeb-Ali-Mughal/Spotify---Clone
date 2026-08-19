@@ -1,0 +1,13 @@
+SONG SETUP
+
+For the Diljit playlist, put your MP3 here:
+
+songs/Diljit/song.mp3
+
+The current JavaScript is configured to load that file even when using VS Code Live Server.
+
+If you add another song, for example song2.mp3, add it to SONG_MANIFEST in js/script.js:
+
+"songs/Diljit": ["song.mp3", "song2.mp3"]
+
+Do not rename the extension; it must be a real .mp3 audio file.
